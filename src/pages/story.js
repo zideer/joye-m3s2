@@ -52,7 +52,7 @@ const pagerCard = (story, direction) => {
     }
     return `<a class="pager-card pager-card--empty" href="#/stories">
         <span class="pager-card__label">这一册读完了 ${icon('clover')}</span>
-        <strong>这是本学期的最后一篇。寒假再见。</strong>
+        <strong>这是本学期的最后一篇。暑假再见。</strong>
       </a>`;
   }
   const isNext = direction === 'next';

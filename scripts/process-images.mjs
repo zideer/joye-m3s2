@@ -8,19 +8,18 @@ const outputRoot = path.join(root, 'public', 'images');
 
 const storyIds = Array.from({ length: 35 }, (_, index) => String(index + 1).padStart(2, '0'));
 const scenes = [
-  'home',
-  'school-gate',
-  'classroom',
-  'camphor-tree',
-  'grandma-window',
-  'piano-corner',
-  'kitchen',
-  'spring-window'
+  'countdown-board',
+  'pe-exam',
+  'may-sakura',
+  'wish-form',
+  'exam-day',
+  'graduation',
+  'baby-question-book'
 ];
 
 const targets = [
   { source: 'hero-home.png', output: 'hero/hero.webp', width: 1792, height: 1024 },
-  ...['joye', 'hengzhi', 'yihan', 'zimo', 'qinghe'].map((id) => ({
+  ...['joye', 'hetang', 'qinlang', 'luoyiming', 'jiangxiaoou', 'hengzhi', 'yihan', 'zimo', 'chengye', 'qinghe', 'dad'].map((id) => ({
     source: `character-${id}.png`,
     output: `characters/${id}.webp`,
     width: 900,
